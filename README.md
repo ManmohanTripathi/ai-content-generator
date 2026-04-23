@@ -123,7 +123,7 @@ Every generation is saved to your account. Browse past outputs, re-use prompts, 
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/vasug27/AI-Content-Generator.git
+git clone https://github.com/ManmohanTripathi/ai-content-generator.git
 cd AI-Content-Generator
 ```
 
